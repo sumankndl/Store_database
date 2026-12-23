@@ -5,6 +5,12 @@ Date: 19 Sep 2021
 Time: 12:31:18 pm
 */
 
+-- Loads into its own database. Running this file again resets the tables below.
+CREATE DATABASE IF NOT EXISTS store_database;
+USE store_database;
+
+DROP TABLE IF EXISTS PROD_VEN, INV_PRODUCT, VENDOR, PRODUCT, BRAND, INVOICE, EMPLOYEE, DEPARTMENT, CUSTOMER;
+
 -- Table: Customer
 
 CREATE TABLE CUSTOMER (
@@ -229,25 +235,3 @@ INSERT INTO PROD_VEN VALUES ('7007','3337');
 INSERT INTO PROD_VEN VALUES ('7008','3338');
 INSERT INTO PROD_VEN VALUES ('7009','3339');
 INSERT INTO PROD_VEN VALUES ('7010','3340');
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
